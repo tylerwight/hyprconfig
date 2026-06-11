@@ -1,0 +1,16 @@
+2026-06-10 18:14:14 history|grep -i pacman
+2026-06-10 17:51:31 sudo pacman -S hyprlock
+2026-06-10 17:51:23 sudo pacman -S hypridle
+2026-06-10 16:05:43 sudo pacman -S brightnessctl
+2026-06-08 16:37:50 sudo pacman -S discord
+2026-06-08 16:36:22 sudo pacman -Ss discord
+2026-06-08 09:23:47 sudo pacman -S otf-font-awesome
+2026-06-08 09:20:44 sudo pacman -S waybar
+2026-06-08 09:20:33 sudo pacman -R quickshell
+2026-06-07 22:15:21 sudo pacman -S flatpak
+2026-06-07 19:14:00 sudo pacman -S hyprlauncher
+2026-06-07 19:13:37 sudo pacman -S quickshell
+2026-06-07 19:12:59 sudo pacman -S dunst
+2026-06-07 19:11:55 sudo pacman -S hyprpolkitagent
+2026-06-07 19:08:45 sudo pacman -S hyprpaper
+2026-06-07 19:08:39 pacman -S hyprpaper
